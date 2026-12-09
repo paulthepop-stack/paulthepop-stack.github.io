@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuthuppulli Privacy Policy</title>
+<meta name="description" content="How the Kuthuppulli expense and income ledger app handles your data.">
+<style>
+  :root { color-scheme: light dark; --bg:#fffaf3; --fg:#2a2118; --muted:#6b5d4f; --line:#e6d9c8; --card:#fff3e0; --accent:#b4540a; --mark:#fff176; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1b1612; --fg:#f0e6da; --muted:#b5a695; --line:#3a2f26; --card:#272019; --accent:#ffb36b; --mark:#5c4f00; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Malayalam",sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:2rem; line-height:1.2; margin:0 0 4px; }
+  h2 { font-size:1.25rem; margin:2.2em 0 .5em; padding-top:.4em; border-top:1px solid var(--line); }
+  h3 { font-size:1.05rem; margin:1.4em 0 .3em; }
+  p, ul, ol { margin:.6em 0; }
+  li { margin:.25em 0; }
+  a { color:var(--accent); }
+  .meta { color:var(--muted); margin:0 0 24px; }
+  .summary { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:4px 20px 12px; }
+  .summary h2 { border:0; margin-top:.9em; padding:0; }
+  table { width:100%; border-collapse:collapse; margin:1em 0; font-size:.95rem; }
+  th, td { text-align:left; vertical-align:top; padding:8px 10px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; }
+  mark { background:var(--mark); color:inherit; padding:0 3px; border-radius:3px; }
+  code { font:.9em ui-monospace,Consolas,monospace; background:var(--card); padding:1px 5px; border-radius:4px; }
+  @media (max-width:560px) { table, thead, tbody, tr, th, td { display:block; } thead { display:none; } td { border:0; padding:2px 0; } tr { border-bottom:1px solid var(--line); padding:8px 0; } td:first-child { font-weight:600; } }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Kuthuppulli Privacy Policy</h1>
+<p class="meta">Effective date: 25 November 2026 &middot; Applies to Kuthuppulli version 2.2.6 and later &middot; Android package <code>com.pjthetechie.kuthuppulli</code></p>
+
+<div class="summary">
+  <h2>The short version</h2>
+  <ul>
+    <li>Kuthuppulli is an offline daily expense and income ledger. <strong>Your entries are stored on your device.</strong> You don't need an account to use it.</li>
+    <li>We run no servers for this app. <strong>We never receive, see or store your records.</strong></li>
+    <li>There are <strong>no ads, no analytics, no crash-reporting services and no tracking.</strong></li>
+    <li>The only time data leaves your device on its own is if <strong>you choose to turn on Google Drive backup</strong>. Your backup then goes straight from your phone to a private, hidden app folder in <em>your own</em> Google Drive.</li>
+    <li>You can turn the backup off, delete it, or clear all local data at any time.</li>
+  </ul>
+</div>
+
+<h2>1. Who we are</h2>
+<p>Kuthuppulli is developed by Paul P Jose (&ldquo;we&rdquo;, &ldquo;us&rdquo;). This policy explains what information the Kuthuppulli app handles, why, and the choices you have. You can reach us at pjthetechie@gmail.com.</p>
+
+<h2>2. Information the app stores on your device</h2>
+<p>To work as a ledger, Kuthuppulli keeps the following in the app's private storage on your device:</p>
+<ul>
+  <li><strong>Ledger entries you create:</strong> title, description, category, whether it is income or an expense, amount, date, and the time it was created or edited.</li>
+  <li><strong>Recurring schedules you set up:</strong> frequency, start and end dates, and how many entries have been generated.</li>
+  <li><strong>Preferences:</strong> your chosen currency, light or dark theme, and whether the balance card is shown.</li>
+</ul>
+<p>This information stays on your device. Other apps cannot read it, and we cannot access it. Android's own cloud backup and device-to-device transfer are switched off for Kuthuppulli, so Android does not copy your ledger anywhere either. Because the data lives only on your device, <strong>uninstalling the app or clearing its storage permanently removes it</strong> unless you have made a backup.</p>
+
+<h2>3. Information we do not collect</h2>
+<p>Kuthuppulli does not collect or request:</p>
+<ul>
+  <li>your name, phone number or any sign-up details (there is no sign-up);</li>
+  <li>your location, contacts, calendar, camera, microphone, photos or files (other than a file you pick yourself when restoring a backup);</li>
+  <li>advertising IDs, device identifiers, usage analytics or crash reports;</li>
+  <li>payment card or bank account details. Kuthuppulli does not connect to banks, move money, or process payments. It only records what you type in.</li>
+</ul>
+
+<h2>4. Optional Google Drive backup (Android)</h2>
+<p>Google Drive backup is <strong>off by default</strong>. It turns on only when you open Settings, switch on <em>Auto-sync to Google Drive</em>, and approve Google's sign-in and permission screen.</p>
+
+<h3>What is sent</h3>
+<p>A single backup file named <code>Kuthuppulli_Backup_v1.json</code> containing your <strong>ledger entries, recurring schedules and currency</strong>. Your theme and balance-visibility preferences are not included.</p>
+
+<h3>Where it goes</h3>
+<p>The file is sent over HTTPS directly from your device to Google, and saved in your Google account's <strong>private app-data folder</strong> (<code>appDataFolder</code>). This is a hidden area of your Drive that only Kuthuppulli can read and write. It does not appear in the normal &ldquo;My Drive&rdquo; list and the app cannot see any of your other Drive files. <strong>No Kuthuppulli server is involved, and we cannot access your backup.</strong></p>
+
+<h3>Google permissions requested</h3>
+<table>
+  <thead><tr><th>Permission (scope)</th><th>Why we ask for it</th></tr></thead>
+  <tbody>
+    <tr><td>See, create and delete its own configuration data in your Google Drive<br><code>drive.appdata</code></td><td>To save and restore the backup file in the hidden app folder.</td></tr>
+    <tr><td>See your primary Google Account email address<br><code>userinfo.email</code></td><td>To show you which account is linked, and to make sure automatic backups keep going to that same account.</td></tr>
+  </tbody>
+</table>
+<p>The app keeps only the linked email address, an on/off flag, the time of the last backup and any error message, in its private storage on your device. Google Play services manages the sign-in tokens; Kuthuppulli does not store your Google password or tokens, and there is no client secret or refresh token held by us.</p>
+
+<h3>When it runs</h3>
+<ul>
+  <li>Once you turn it on, the app backs up your ledger and then roughly <strong>once a day around 9 pm</strong> (device local time). Android may delay this while you are offline or saving battery.</li>
+  <li>You can also tap <em>Sync now</em>.</li>
+  <li>If you reinstall the app, or use a new phone, sign in to the same Google account to restore your records. If both the device and Drive already contain records, the app asks which copy to keep. It never merges or replaces data silently.</li>
+</ul>
+<p>The backup is protected by the security of your Google account and Google's infrastructure. Kuthuppulli does not add its own separate password or encryption on top of it, so keep your Google account secure.</p>
+
+<h3>Google API Services User Data Policy</h3>
+<p>Kuthuppulli's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. In practice: the data is used only to provide the backup and restore feature you asked for; it is not shared, sold or used for advertising, and no person at Kuthuppulli reads it.</p>
+
+<h2>5. Permissions the app uses</h2>
+<table>
+  <thead><tr><th>Android permission</th><th>Purpose</th></tr></thead>
+  <tbody>
+    <tr><td>Internet</td><td>Used only for the optional Google Drive backup. If you never turn that on, the app does not use the network.</td></tr>
+    <tr><td>Notifications</td><td>To show the status of a background Drive backup (for example &ldquo;Backup synced to&hellip;&rdquo;). It is optional. If you decline, backups still run. These notifications mention your linked email address and are marked private on the lock screen.</td></tr>
+  </tbody>
+</table>
+
+<h2>6. Backups, exports and sharing you start yourself</h2>
+<p>Settings lets you save a local <strong>JSON backup</strong> (<em>Backup Data</em>) and export all data as <strong>CSV</strong>, and Reports lets you create <strong>PDF or CSV</strong> files and print. When you do this, the app hands the file to Android's share sheet or print service, and <strong>you choose where it goes</strong> (for example Files, email or a messaging app). From that point the file is handled by the app or service you chose, under its own privacy policy, and is outside our control.</p>
+<p>These files are <strong>not encrypted</strong>, so store and share them carefully. <em>Restore Data</em> lets you pick a backup file from your device; it is read on the device and checked before it replaces your ledger.</p>
+
+<h2>7. Third parties</h2>
+<ul>
+  <li><strong>Google</strong> &mdash; only if you enable Drive backup, and for sign-in and Google Play services on your device. Google's handling of your data is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+  <li><strong>Google Play</strong> &mdash; if you installed Kuthuppulli from the Play Store, Google may collect its own install and device information under its own policies. We do not receive your personal information from it.</li>
+  <li><strong>Apps you share to</strong> &mdash; see section 6.</li>
+</ul>
+<p>Kuthuppulli contains no advertising, analytics, attribution or crash-reporting SDKs. We do not sell or rent personal information, and we do not share it for advertising.</p>
+
+<h2>8. How long data is kept, and how to delete it</h2>
+<table>
+  <thead><tr><th>Data</th><th>How long</th><th>How to delete it</th></tr></thead>
+  <tbody>
+    <tr><td>Entries, schedules and preferences on your device</td><td>Until you delete them</td><td>Settings &rarr; <em>Clear local data</em>, or uninstall the app, or clear its storage in Android settings.</td></tr>
+    <tr><td>Google Drive backup</td><td>Until you delete it. Turning off sync, clearing local data or uninstalling does <strong>not</strong> delete it.</td><td>In Google Drive on the web: Settings &rarr; Manage apps &rarr; Kuthuppulli &rarr; Options &rarr; <em>Delete hidden app data</em>. (Menu names may change over time.)</td></tr>
+    <tr><td>Google's access to your account</td><td>Until you revoke it</td><td>Turn off <em>Auto-sync to Google Drive</em> in the app, and remove Kuthuppulli from the third-party apps and services with access in your Google Account security settings.</td></tr>
+    <tr><td>Files you exported or shared</td><td>Wherever you put them</td><td>Delete them from that location.</td></tr>
+  </tbody>
+</table>
+<p>Because we hold no copy of your data, we cannot delete it for you or recover it if you lose your device without a backup. Deleting it yourself using the steps above is complete.</p>
+
+<h2>9. Security</h2>
+<p>Your records sit in the app's private storage, which Android isolates from other apps. The app does not allow unencrypted (cleartext) network connections, and the Drive backup travels over HTTPS. No method of storage or transfer is perfectly secure, and the app has no passcode or lock of its own, so anyone who can unlock your phone can open Kuthuppulli. Use your device's screen lock, and keep exported backup files in a private place.</p>
+
+<h2>10. Children</h2>
+<p>Kuthuppulli is a general-purpose personal finance tool and is not directed at children under 13. We do not knowingly collect personal information from anyone, children included, because the app does not send information to us.</p>
+
+<h2>11. Your choices and rights</h2>
+<p>Because your data stays on your device or in your own Google account, you stay in control of it:</p>
+<ul>
+  <li><strong>Access and portability:</strong> view everything in the app, or export it as JSON, CSV or PDF.</li>
+  <li><strong>Correction:</strong> edit or delete any entry or schedule.</li>
+  <li><strong>Deletion:</strong> see section 8.</li>
+  <li><strong>Withdraw consent:</strong> turn off Drive sync and revoke Google access whenever you like. Local tracking keeps working.</li>
+</ul>
+<p>If you have questions about your privacy or want to exercise a right under the law that applies to you, contact us using the details below.</p>
+
+<h2>12. Other platforms</h2>
+<p>Kuthuppulli is built primarily for Android. If you run a web, Windows or other build, the same principles apply: records are kept locally (in the browser's site storage or the application documents folder), Google Drive backup is available only on Android, and clearing site data or deleting the folder removes your records.</p>
+
+<h2>13. Changes to this policy</h2>
+<p>If the app's data handling changes, for example by adding a new feature that sends data off your device, we will update this page and its effective date before the change takes effect, and mention it in the app's release notes. Please check back from time to time.</p>
+
+<h2>14. Contact</h2>
+<p>Paul P Jose<br>Email: pjthetechie@gmail.com</p>
+
+</main>
+</body>
+</html>
