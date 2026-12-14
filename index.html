@@ -7,6 +7,7 @@
 <meta name="google-site-verification" content="aVGLb90rollO1DAxYkr8wRorxNjGqmxxWT_lN8mMEM4" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kuthuppulli - Daily expense and income ledger</title>
+<link rel="icon" type="image/png" href="icon.png">
 <meta name="description" content="Kuthuppulli is an offline daily expense and income ledger for Android, with optional backup to your own Google Drive.">
 <style>
   :root { color-scheme: light dark; --bg:#fffaf3; --fg:#2a2118; --muted:#6b5d4f; --line:#e6d9c8; --card:#fff3e0; --accent:#b4540a; --accent-fg:#ffffff; }
@@ -21,6 +22,7 @@
   p, ul { margin:.6em 0; }
   li { margin:.3em 0; }
   a { color:var(--accent); }
+  .logo { display:block; width:96px; height:96px; border-radius:22px; margin-bottom:16px; }
   .tagline { font-size:1.15rem; color:var(--muted); margin:0 0 24px; }
   .button { display:inline-block; background:var(--accent); color:var(--accent-fg); padding:10px 20px; border-radius:999px; text-decoration:none; font-weight:600; }
   .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:4px 20px 12px; margin-top:24px; }
@@ -30,34 +32,41 @@
 <body>
 <main>
 
+<img class="logo" src="icon.png" alt="Kuthuppulli app icon" width="96" height="96">
 <h1>Kuthuppulli</h1>
-<p class="tagline">A simple daily expense and income ledger for Android.</p>
+<p class="tagline">A simple daily expense and income ledger for Android, by Paul P Jose.</p>
 <p><a class="button" href="https://play.google.com/store/apps/details?id=com.pjthetechie.kuthuppulli">Get it on Google Play</a></p>
 
-<p>Kuthuppulli is a personal bookkeeping app. Use it to note what you earn and spend each day, see where your money goes in charts and reports, and keep a backup of your records. It does not connect to banks, move money or process payments.</p>
+<p>Kuthuppulli is a personal bookkeeping app. The name comes from the traditional Kerala usage for a small account book of day-to-day money entries. Use it to note what you earn and spend each day, see where your money goes in charts and reports, and keep a backup of your records. It does not connect to banks, move money or process payments.</p>
 
 <div class="card">
   <h2>What it does</h2>
   <ul>
-    <li>Record your daily income and expenses in seconds.</li>
-    <li>Set up recurring entries for regular payments.</li>
-    <li>Search your entries, including Malayalam text.</li>
-    <li>Works fully offline. No account needed.</li>
-    <li>No ads, no analytics, no tracking.</li>
+    <li><strong>Daily entries:</strong> record income and expenses with a title, description, category, amount and date, and edit or delete them later.</li>
+    <li><strong>Recurring entries:</strong> repeat regular payments daily, weekly, monthly, yearly or every chosen number of days.</li>
+    <li><strong>Overview and charts:</strong> see income, expense and balance for a period, with charts over time and by category.</li>
+    <li><strong>Search and filters:</strong> filter by date range, type and category, and search your entries, including Malayalam text.</li>
+    <li><strong>Reports:</strong> narrow by amount, then create PDF or CSV files, or print.</li>
+    <li><strong>Backup and restore:</strong> save a backup file yourself, export everything as CSV, or turn on Google Drive backup.</li>
+    <li><strong>Settings:</strong> choose your currency (INR, USD, EUR, GBP, AED, SAR or KWD), light or dark theme, and whether the balance is shown.</li>
+    <li>Works offline. No account needed. No ads, no analytics, no tracking.</li>
   </ul>
 </div>
 
 <h2>Why Kuthuppulli asks for Google access</h2>
-<p>Google sign-in is optional and is used only for the Google Drive backup and restore feature. If you turn it on, the app asks for:</p>
+<p>Google sign-in is optional and is used only for the Google Drive backup and restore feature. You can use every other part of the app without it. If you turn it on, the app asks for:</p>
 <ul>
-  <li><strong>Its own app data in your Google Drive</strong> (<code>drive.appdata</code>), to save and restore one backup file in a hidden folder. It cannot see your other Drive files.</li>
+  <li><strong>Its own app data in your Google Drive</strong> (<code>drive.appdata</code>), to save and restore one backup file containing your entries, recurring schedules and currency in a hidden folder. It cannot see your other Drive files.</li>
   <li><strong>Your Google Account email address</strong> (<code>userinfo.email</code>), to show which account is linked and keep backups going to it.</li>
 </ul>
-<p>Kuthuppulli has no AI features. It does not use Google user data to train AI models, and it does not create or process images.</p>
+<p>The backup goes directly from your device to your own Google Drive. Google user data is not sold, shared or used for advertising. Kuthuppulli has no AI features, does not use Google user data to train AI models, and does not create or process images.</p>
+<p>You can turn the backup off in the app at any time. See how to <a href="privacy-policy.html#delete">delete your backup and revoke access</a>.</p>
 
 <h2>Your data stays yours</h2>
-<p>Your entries are stored on your device. If you choose, Kuthuppulli can back them up to a private, hidden app folder in your own Google Drive, and restore them after you reinstall the app. We run no servers and never see your records.</p>
-<p>Read the full <a href="privacy-policy.html">Privacy Policy</a>.</p>
+<p>Your entries are stored on your device. We run no servers and never see your records. Read the full <a href="privacy-policy.html">Privacy Policy</a>.</p>
+
+<h2>Contact</h2>
+<p>Kuthuppulli is developed by Paul P Jose. Email: <a href="mailto:pjthetechie@gmail.com">pjthetechie@gmail.com</a></p>
 
 <footer>
   &copy; Kuthuppulli &middot; <a href="privacy-policy.html">Privacy Policy</a>
